@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Irish Law Guide - Complete Legislation</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Irish Law Guide">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#2E7D32">
+    <meta name="msapplication-TileColor" content="#2E7D32">
+    <meta name="msapplication-tap-highlight" content="no">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="img/icon-192.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="img/icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="img/icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
+    
+    <!-- Splash Screens for iOS -->
+    <link rel="apple-touch-startup-image" href="img/splash-iphone5.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)">
+    <link rel="apple-touch-startup-image" href="img/splash-iphone6.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)">
+    <link rel="apple-touch-startup-image" href="img/splash-iphoneplus.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="img/splash-iphonex.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="img/splash-iphone12.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Flaticon Icons -->
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.1.0/uicons-regular-straight/css/uicons-regular-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.1.0/uicons-solid-straight/css/uicons-solid-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.1.0/uicons-thin-straight/css/uicons-thin-straight.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://cdn-uicons.flaticon.com">
+    
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        :root {
+            --primary-green: #2E7D32;
+            --secondary-green: #4CAF50;
+            --light-green: #E8F5E8;
+            --dark-green: #1B5E20;
+            --accent-green: #81C784;
+            --text-dark: #2E3A47;
+            --text-light: #6B7280;
+            --warning: #FF9800;
+            --danger: #F44336;
+            --blue: #2196F3;
+            --purple: #9C27B0;
+            --orange: #FF9800;
+            --teal: #009688;
+            --indigo: #3F51B5;
+            --pink: #E91E63;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--light-green) 0%, #ffffff 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        
+        .app-container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--dark-green) 100%);
+            color: white;
+            padding: 25px 20px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '⚖️';
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 2em;
+            opacity: 0.3;
+        }
+        
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .stat-item {
+            background: rgba(255,255,255,0.2);
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-number {
+            font-size: 1.4em;
+            font-weight: bold;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.8em;
+            opacity: 0.9;
+        }
+        
+        .search-box {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid var(--accent-green);
+            border-radius: 12px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+            transform: translateY(-1px);
+        }
+        
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .action-btn {
+            background: white;
+            border: 2px solid var(--secondary-green);
+            padding: 18px 12px;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            color: var(--dark-green);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .action-btn.blue {
+            border-color: var(--blue);
+            color: #1565C0;
+        }
+        
+        .action-btn.purple {
+            border-color: var(--purple);
+            color: #7B1FA2;
+        }
+        
+        .action-btn.orange {
+            border-color: var(--orange);
+            color: #E65100;
+        }
+        
+        .action-btn.teal {
+            border-color: var(--teal);
+            color: #00695C;
+        }
+        
+        .action-btn.indigo {
+            border-color: var(--indigo);
+            color: #283593;
+        }
+        
+        .action-btn.active {
+            background: var(--secondary-green);
+            color: white;
+        }
+        
+        .action-btn.blue.active {
+            background: var(--blue);
+            color: white;
+        }
+        
+        .action-btn.purple.active {
+            background: var(--purple);
+            color: white;
+        }
+        
+        .action-btn.orange.active {
+            background: var(--orange);
+            color: white;
+        }
+        
+        .action-btn.teal.active {
+            background: var(--teal);
+            color: white;
+        }
+        
+        .action-btn.indigo.active {
+            background: var(--indigo);
+            color: white;
+        }
+        
+        .action-btn:hover {
+            background: var(--secondary-green);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+        
+        .action-btn.blue:hover {
+            background: var(--blue);
+        }
+        
+        .action-btn.purple:hover {
+            background: var(--purple);
+        }
+        
+        .action-btn.orange:hover {
+            background: var(--orange);
+        }
+        
+        .action-btn.teal:hover {
+            background: var(--teal);
+        }
+        
+        .action-btn.indigo:hover {
+            background: var(--indigo);
+        }
+        
+        .action-icon {
+            font-size: 1.5em;
+        }
+        
+        .flaticon-icon {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+        }
+        
+        .content-section {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            color: var(--dark-green);
+            margin-bottom: 20px;
+            font-size: 1.4em;
+            border-bottom: 3px solid var(--accent-green);
+            padding-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title.blue {
+            color: #1565C0;
+            border-bottom-color: var(--blue);
+        }
+        
+        .section-title.purple {
+            color: #7B1FA2;
+            border-bottom-color: var(--purple);
+        }
+        
+        .section-title.orange {
+            color: #E65100;
+            border-bottom-color: var(--orange);
+        }
+        
+        .section-title.teal {
+            color: #00695C;
+            border-bottom-color: var(--teal);
+        }
+        
+        .section-title.indigo {
+            color: #283593;
+            border-bottom-color: var(--indigo);
+        }
+        
+        .law-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .law-category {
+            background: linear-gradient(135deg, var(--light-green) 0%, #ffffff 100%);
+            padding: 25px;
+            border-radius: 16px;
+            border: 2px solid var(--accent-green);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .law-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.2);
+        }
+        
+        .law-category.blue {
+            border-color: var(--blue);
+            background: linear-gradient(135deg, #E3F2FD 0%, #ffffff 100%);
+        }
+        
+        .law-category.purple {
+            border-color: var(--purple);
+            background: linear-gradient(135deg, #F3E5F5 0%, #ffffff 100%);
+        }
+        
+        .law-category.orange {
+            border-color: var(--orange);
+            background: linear-gradient(135deg, #FFF3E0 0%, #ffffff 100%);
+        }
+        
+        .law-category.teal {
+            border-color: var(--teal);
+            background: linear-gradient(135deg, #E0F2F1 0%, #ffffff 100%);
+        }
+        
+        .law-category.indigo {
+            border-color: var(--indigo);
+            background: linear-gradient(135deg, #E8EAF6 0%, #ffffff 100%);
+        }
+        
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .category-icon {
+            font-size: 2.5em;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary-green);
+            color: white;
+            border-radius: 12px;
+        }
+        
+        .category-icon.blue {
+            background: var(--blue);
+        }
+        
+        .category-icon.purple {
+            background: var(--purple);
+        }
+        
+        .category-icon.orange {
+            background: var(--orange);
+        }
+        
+        .category-icon.teal {
+            background: var(--teal);
+        }
+        
+        .category-icon.indigo {
+            background: var(--indigo);
+        }
+        
+        .category-title {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--dark-green);
+        }
+        
+        .category-title.blue {
+            color: #1565C0;
+        }
+        
+        .category-title.purple {
+            color: #7B1FA2;
+        }
+        
+        .category-title.orange {
+            color: #E65100;
+        }
+        
+        .category-title.teal {
+            color: #00695C;
+        }
+        
+        .category-title.indigo {
+            color: #283593;
+        }
+        
+        .category-description {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .category-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9em;
+            color: var(--text-light);
+        }
+        
+        .article-list {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+        
+        .article-item {
+            padding: 18px;
+            border-left: 5px solid var(--secondary-green);
+            margin-bottom: 12px;
+            background: var(--light-green);
+            border-radius: 0 12px 12px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .article-item.blue {
+            border-left-color: var(--blue);
+            background: #E3F2FD;
+        }
+        
+        .article-item.purple {
+            border-left-color: var(--purple);
+            background: #F3E5F5;
+        }
+        
+        .article-item.orange {
+            border-left-color: var(--orange);
+            background: #FFF3E0;
+        }
+        
+        .article-item.teal {
+            border-left-color: var(--teal);
+            background: #E0F2F1;
+        }
+        
+        .article-item.indigo {
+            border-left-color: var(--indigo);
+            background: #E8EAF6;
+        }
+        
+        .article-item.favorite {
+            border-left-color: var(--warning);
+            background: #FFF3E0;
+        }
+        
+        .article-item:hover {
+            background: var(--accent-green);
+            transform: translateX(8px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .article-item.blue:hover {
+            background: #BBDEFB;
+        }
+        
+        .article-item.purple:hover {
+            background: #E1BEE7;
+        }
+        
+        .article-item.orange:hover {
+            background: #FFE0B2;
+        }
+        
+        .article-item.teal:hover {
+            background: #B2DFDB;
+        }
+        
+        .article-item.indigo:hover {
+            background: #C5CAE9;
+        }
+        
+        .article-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        
+        .article-title {
+            font-weight: 700;
+            color: var(--dark-green);
+            flex: 1;
+            font-size: 1.1em;
+        }
+        
+        .article-year {
+            background: var(--primary-green);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 8px;
+            font-size: 0.8em;
+            font-weight: 600;
+        }
+        
+        .article-year.blue {
+            background: var(--blue);
+        }
+        
+        .article-year.purple {
+            background: var(--purple);
+        }
+        
+        .article-year.orange {
+            background: var(--orange);
+        }
+        
+        .article-year.teal {
+            background: var(--teal);
+        }
+        
+        .article-year.indigo {
+            background: var(--indigo);
+        }
+        
+        .favorite-btn {
+            background: none;
+            border: none;
+            font-size: 1.2em;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .favorite-btn:hover {
+            background: rgba(255,255,255,0.5);
+            transform: scale(1.1);
+        }
+        
+        .article-content {
+            color: var(--text-light);
+            font-size: 0.92em;
+            line-height: 1.5;
+        }
+        
+        .article-keywords {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        
+        .keyword {
+            background: var(--primary-green);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.7em;
+            font-weight: 600;
+        }
+        
+        .keyword.blue {
+            background: var(--blue);
+        }
+        
+        .keyword.purple {
+            background: var(--purple);
+        }
+        
+        .keyword.orange {
+            background: var(--orange);
+        }
+        
+        .keyword.teal {
+            background: var(--teal);
+        }
+        
+        .keyword.indigo {
+            background: var(--indigo);
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        
+        .tool-card {
+            background: linear-gradient(135deg, var(--light-green) 0%, #ffffff 100%);
+            padding: 25px 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid var(--accent-green);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.2);
+            border-color: var(--secondary-green);
+        }
+        
+        .tool-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            color: var(--primary-green);
+        }
+        
+        .tool-card h3 {
+            color: var(--dark-green);
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .tool-card p {
+            color: var(--text-light);
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 25px 20px;
+            color: var(--dark-green);
+            font-size: 0.9em;
+            border-top: 2px solid var(--light-green);
+            margin-top: 20px;
+        }
+        
+        .back-btn {
+            background: var(--secondary-green);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .back-btn:hover {
+            background: var(--primary-green);
+            transform: translateX(-3px);
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        
+        .action-button {
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            font-size: 0.9em;
+        }
+        
+        .action-button.blue {
+            background: var(--blue);
+        }
+        
+        .action-button.purple {
+            background: var(--purple);
+        }
+        
+        .action-button.orange {
+            background: var(--orange);
+        }
+        
+        .action-button.teal {
+            background: var(--teal);
+        }
+        
+        .action-button.indigo {
+            background: var(--indigo);
+        }
+        
+        .action-button.secondary {
+            background: var(--accent-green);
+            color: var(--dark-green);
+        }
+        
+        .action-button.warning {
+            background: var(--warning);
+            color: white;
+        }
+        
+        .action-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .notes-section {
+            margin-top: 25px;
+            padding: 20px;
+            background: #FFF9C4;
+            border-radius: 12px;
+            border: 2px solid #FFD54F;
+        }
+        
+        .notes-title {
+            color: #5D4037;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        .notes-input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #FFD54F;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            resize: vertical;
+            min-height: 80px;
+        }
+        
+        .notes-list {
+            margin-top: 15px;
+        }
+        
+        .note-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border-left: 4px solid #FFD54F;
+        }
+        
+        .note-date {
+            font-size: 0.8em;
+            color: var(--text-light);
+            margin-bottom: 5px;
+        }
+        
+        .note-content {
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+        
+        .note-actions {
+            margin-top: 10px;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+        
+        .loading-spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid var(--primary-green);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 2s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .constitution-articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .article-card {
+            background: var(--light-green);
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-green);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .article-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.2);
+        }
+        
+        .article-number {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: var(--primary-green);
+            margin-bottom: 8px;
+        }
+        
+        .article-card-title {
+            font-weight: 600;
+            color: var(--dark-green);
+            margin-bottom: 8px;
+        }
+        
+        .article-card-content {
+            color: var(--text-light);
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--light-green);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--secondary-green);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-green);
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .quick-actions {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-bar {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+            
+            .law-categories {
+                grid-template-columns: 1fr;
+            }
+            
+            .app-container {
+                padding: 10px;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+            }
+            
+            .constitution-articles {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .quick-actions {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                padding: 20px 15px;
+            }
+            
+            .content-section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1><i class="fi fi-rs-scale"></i> Irish Law Guide</h1>
+            <p>Complete Irish Legislation Database</p>
+            
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalLaws">Loading...</span>
+                    <span class="stat-label">Laws</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="favoriteCount">0</span>
+                    <span class="stat-label">Favorites</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="notesCount">0</span>
+                    <span class="stat-label">Notes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="categoriesCount">Loading...</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="🔍 Search by keyword: crime, employment, contract, property, constitution..." id="searchInput">
+            <div class="quick-actions">
+                <div class="action-btn" onclick="showSection('dashboard')" id="btnDashboard">
+                    <i class="fi fi-rs-home flaticon-icon"></i>
+                    <span>Dashboard</span>
+                </div>
+                <div class="action-btn indigo" onclick="showSection('criminal')" id="btnCriminal">
+                    <i class="fi fi-rs-handcuffs flaticon-icon"></i>
+                    <span>Criminal Law</span>
+                </div>
+                <div class="action-btn orange" onclick="showSection('labor')" id="btnLabor">
+                    <i class="fi fi-rs-briefcase flaticon-icon"></i>
+                    <span>Labor Law</span>
+                </div>
+                <div class="action-btn teal" onclick="showSection('administrative')" id="btnAdministrative">
+                    <i class="fi fi-rs-building flaticon-icon"></i>
+                    <span>Administrative</span>
+                </div>
+                <div class="action-btn" onclick="showSection('constitution')" id="btnConstitution">
+                    <i class="fi fi-rs-document flaticon-icon"></i>
+                    <span>Constitution</span>
+                </div>
+                <div class="action-btn blue" onclick="showSection('civil')" id="btnCivil">
+                    <i class="fi fi-rs-balance-scale flaticon-icon"></i>
+                    <span>Civil Codes</span>
+                </div>
+                <div class="action-btn purple" onclick="showSection('regulations')" id="btnRegulations">
+                    <i class="fi fi-rs-clipboard-list flaticon-icon"></i>
+                    <span>Regulations</span>
+                </div>
+                <div class="action-btn" onclick="showSection('favorites')" id="btnFavorites">
+                    <i class="fi fi-rs-star flaticon-icon"></i>
+                    <span>Favorites</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="contentArea">
+            <div class="content-section">
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                    <p>Loading Irish Legislation Database...</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Irish Law Guide v5.0 • Complete Irish Legislation Database</p>
+            <p style="margin-top: 8px; font-size: 0.8em; opacity: 0.7;">Data sourced from Irish Statute Book</p>
+        </div>
+    </div>
+
+    <script>
+    // Comprehensive Irish Law Database with all 50 Constitutional Articles
+    const irishLawData = {
+        constitution: {
+            title: "Constitution of Ireland (Bunreacht na hÉireann)",
+            description: "The fundamental law of Ireland establishing the structure of government and fundamental rights",
+            icon: "fi fi-rs-document",
+            color: "green",
+            laws: {
+                "Article 1 - The Irish Nation": {
+                    content: `The Irish nation hereby affirms its inalienable, indefeasible, and sovereign right to choose its own form of Government, to determine its relations with other nations, and to develop its life, political, economic and cultural, in accordance with its own genius and traditions.`,
+                    year: 1937,
+                    keywords: ["nation", "sovereignty", "government", "rights", "tradition"]
+                },
+                "Article 2 - The National Territory": {
+                    content: `The national territory consists of the whole island of Ireland, its islands and the territorial seas. Pending the re-integration of the national territory, and without prejudice to the right of the Parliament and Government established by this Constitution to exercise jurisdiction over the whole of that territory, the laws enacted by that Parliament shall have the like area and extent of application as the laws of Saorstát Éireann.`,
+                    year: 1937,
+                    keywords: ["territory", "island", "jurisdiction", "parliament", "government"]
+                },
+                "Article 3 - Pending Re-integration": {
+                    content: `It is the firm will of the Irish nation, in harmony and friendship, to unite all the people who share the territory of the island of Ireland, in all the diversity of their identities and traditions, recognising that a united Ireland shall be brought about only by peaceful means with the consent of a majority of the people, democratically expressed, in both jurisdictions in the island.`,
+                    year: 1937,
+                    keywords: ["reintegration", "unity", "peace", "democracy", "consent"]
+                },
+                "Article 4 - Name of State": {
+                    content: `The name of the State is Éire, or, in the English language, Ireland.`,
+                    year: 1937,
+                    keywords: ["state", "name", "eire", "ireland"]
+                },
+                "Article 5 - Ireland a sovereign, independent, democratic state": {
+                    content: `Ireland is a sovereign, independent, democratic state.`,
+                    year: 1937,
+                    keywords: ["sovereign", "independent", "democratic", "state"]
+                },
+                "Article 6 - Powers of Government": {
+                    content: `All powers of government, legislative, executive and judicial, derive, under God, from the people, whose right it is to designate the rulers of the State and, in final appeal, to decide all questions of national policy, according to the requirements of the common good.`,
+                    year: 1937,
+                    keywords: ["government", "powers", "people", "legislative", "executive", "judicial"]
+                },
+                "Article 7 - National Flag": {
+                    content: `The national flag is the tricolour of green, white and orange.`,
+                    year: 1937,
+                    keywords: ["flag", "tricolour", "national", "symbol"]
+                },
+                "Article 8 - Languages": {
+                    content: `The Irish language as the national language is the first official language. The English language is recognised as a second official language.`,
+                    year: 1937,
+                    keywords: ["languages", "irish", "english", "official"]
+                },
+                "Article 9 - Citizenship": {
+                    content: `Notwithstanding any other provision of this Constitution, a person born in the island of Ireland, which includes its islands and seas, who does not have, at the time of the birth of that person, at least one parent who is an Irish citizen or entitled to be an Irish citizen is not entitled to Irish citizenship or nationality, unless provided for by law.`,
+                    year: 1937,
+                    keywords: ["citizenship", "nationality", "birth", "right"]
+                },
+                "Article 10 - Natural Resources": {
+                    content: `All natural resources, including the air and all forms of potential energy, within the jurisdiction of the Parliament and Government established by this Constitution and all royalties and franchises within that jurisdiction belong to the State subject to all estates and interests therein for the time being lawfully vested in any person or body.`,
+                    year: 1937,
+                    keywords: ["resources", "natural", "energy", "state", "royalties"]
+                },
+                "Article 11 - Repeal of Constitution of Saorstát Éireann": {
+                    content: `The Constitution of Saorstát Éireann in force immediately prior to the date of the coming into operation of this Constitution and the Constitution of the Irish Free State (Saorstát Éireann) Act, 1922, are hereby repealed.`,
+                    year: 1937,
+                    keywords: ["repeal", "previous", "constitution", "saorstat eireann"]
+                },
+                "Article 12 - The President": {
+                    content: `There shall be a President of Ireland (Uachtarán na hÉireann), hereinafter called the President, who shall take precedence over all other persons in the State and who shall exercise and perform the powers and functions conferred on the President by this Constitution and by law.`,
+                    year: 1937,
+                    keywords: ["president", "uachtaran", "head of state", "powers"]
+                },
+                "Article 13 - Presidential Powers": {
+                    content: `The President shall, on the nomination of Dáil Éireann, appoint the Taoiseach. The President shall, on the nomination of the Taoiseach with the previous approval of Dáil Éireann, appoint the other members of the Government. The President shall, on the advice of the Taoiseach, accept the resignation or terminate the appointment of any member of the Government.`,
+                    year: 1937,
+                    keywords: ["president", "appointment", "taoiseach", "government", "resignation"]
+                },
+                "Article 14 - Absence or Incapacity of President": {
+                    content: `In the event of the absence of the President, or his temporary incapacity, or his permanent incapacity established, the powers and functions of the President shall be exercised and performed by a Commission consisting of the Chief Justice, the Chairman of Dáil Éireann, and the Chairman of Seanad Éireann.`,
+                    year: 1937,
+                    keywords: ["president", "absence", "incapacity", "commission", "chief justice"]
+                },
+                "Article 15 - The National Parliament": {
+                    content: `The National Parliament shall be called and known, and is in this Constitution generally referred to, as the Oireachtas. The Oireachtas shall consist of the President and two Houses, viz.: a House of Representatives to be called Dáil Éireann and a Senate to be called Seanad Éireann.`,
+                    year: 1937,
+                    keywords: ["parliament", "oireachtas", "dail eireann", "seanad eireann"]
+                },
+                "Article 16 - Dáil Éireann": {
+                    content: `Every citizen without distinction of sex who has reached the age of eighteen years who is not disqualified by law and complies with the provisions of the law relating to the election of members of Dáil Éireann, shall have the right to vote at an election for members of Dáil Éireann.`,
+                    year: 1937,
+                    keywords: ["dail eireann", "election", "vote", "citizen", "rights"]
+                },
+                "Article 17 - Seanad Éireann": {
+                    content: `Seanad Éireann shall be composed of sixty members, of whom eleven shall be nominated members and forty-nine shall be elected members.`,
+                    year: 1937,
+                    keywords: ["seanad eireann", "senate", "members", "nomination", "election"]
+                },
+                "Article 18 - Legislation": {
+                    content: `The Oireachtas shall not enact any law which is in any respect repugnant to this Constitution or any provision thereof. Every law enacted by the Oireachtas which is in any respect repugnant to this Constitution or to any provision thereof, shall, but to the extent only of such repugnancy, be invalid.`,
+                    year: 1937,
+                    keywords: ["legislation", "law", "repugnant", "invalid", "constitution"]
+                },
+                "Article 19 - Money Bills": {
+                    content: `Every Bill which is expressed to be a Bill containing provisions to charge any public expenditure upon the Central Fund or to impose any tax shall be a Money Bill.`,
+                    year: 1937,
+                    keywords: ["money bill", "taxation", "expenditure", "central fund"]
+                },
+                "Article 20 - Time for Consideration of Bills": {
+                    content: `Every Bill shall become law upon being signed by the President.`,
+                    year: 1937,
+                    keywords: ["bills", "president", "signature", "law"]
+                },
+                "Article 21 - Reference of Bills to the Supreme Court": {
+                    content: `The President may, after consultation with the Council of State, refer any Bill to which this Article applies to the Supreme Court for a decision on the question as to whether such Bill or any specified provision or provisions of such Bill is or are repugnant to this Constitution or to any provision thereof.`,
+                    year: 1937,
+                    keywords: ["supreme court", "reference", "bills", "repugnancy"]
+                },
+                "Article 22 - Reference of Bills to the People": {
+                    content: `A Bill containing a proposal of national importance may be referred to the decision of the people.`,
+                    year: 1937,
+                    keywords: ["referendum", "people", "decision", "national importance"]
+                },
+                "Article 23 - The Government": {
+                    content: `The Government shall consist of not less than seven and not more than fifteen members who shall be appointed by the President in accordance with the provisions of this Constitution.`,
+                    year: 1937,
+                    keywords: ["government", "members", "appointment", "president"]
+                },
+                "Article 24 - The Taoiseach": {
+                    content: `The Taoiseach shall keep the President generally informed on matters of domestic and international policy.`,
+                    year: 1937,
+                    keywords: ["taoiseach", "prime minister", "president", "policy"]
+                },
+                "Article 25 - The Attorney General": {
+                    content: `The Attorney General shall be the adviser of the Government in matters of law and legal opinion, and shall exercise and perform all such powers, functions and duties as are conferred or imposed on him by law.`,
+                    year: 1937,
+                    keywords: ["attorney general", "legal", "adviser", "government"]
+                },
+                "Article 26 - The Council of State": {
+                    content: `There shall be a Council of State to aid and counsel the President on all matters on which the President may consult the said Council in relation to the exercise and performance by him of such of his powers and functions as are by this Constitution expressed to be exercisable and performable after consultation with the Council of State.`,
+                    year: 1937,
+                    keywords: ["council of state", "president", "advice", "consultation"]
+                },
+                "Article 27 - The Comptroller and Auditor General": {
+                    content: `There shall be a Comptroller and Auditor General to control on behalf of the State all disbursements and to audit all accounts of moneys administered by or under the authority of the Oireachtas.`,
+                    year: 1937,
+                    keywords: ["comptroller", "auditor general", "accounts", "disbursements"]
+                },
+                "Article 28 - International Relations": {
+                    content: `War shall not be declared and the State shall not participate in any war save with the assent of Dáil Éireann.`,
+                    year: 1937,
+                    keywords: ["war", "international", "relations", "dail eireann"]
+                },
+                "Article 29 - International Agreements": {
+                    content: `Ireland affirms its adherence to the principle of the pacific settlement of international disputes by international arbitration or judicial determination.`,
+                    year: 1937,
+                    keywords: ["international", "agreements", "arbitration", "disputes"]
+                },
+                "Article 30 - The Attorney General in the Courts": {
+                    content: `The Attorney General shall, in all cases in which the interests of the public require, and in all other cases in which he is so directed by the Government, represent the State in the Courts.`,
+                    year: 1937,
+                    keywords: ["attorney general", "courts", "representation", "state"]
+                },
+                "Article 31 - The Courts": {
+                    content: `Justice shall be administered in courts established by law by judges appointed in the manner provided by this Constitution.`,
+                    year: 1937,
+                    keywords: ["courts", "justice", "judges", "administration"]
+                },
+                "Article 32 - The Supreme Court": {
+                    content: `The Supreme Court shall, with such exceptions and subject to such regulations as may be prescribed by law, have appellate jurisdiction from all decisions of the High Court, and shall also have appellate jurisdiction from such decisions of other courts as may be prescribed by law.`,
+                    year: 1937,
+                    keywords: ["supreme court", "appellate", "jurisdiction", "high court"]
+                },
+                "Article 33 - The High Court": {
+                    content: `The Courts of First Instance shall include a High Court invested with full original jurisdiction in and power to determine all matters and questions whether of law or fact, civil or criminal.`,
+                    year: 1937,
+                    keywords: ["high court", "jurisdiction", "original", "civil", "criminal"]
+                },
+                "Article 34 - Courts of Local and Limited Jurisdiction": {
+                    content: `Special courts may be established by law for the trial of offences in cases where it may be determined in accordance with such law that the ordinary courts are inadequate to secure the effective administration of justice.`,
+                    year: 1937,
+                    keywords: ["courts", "local", "limited", "jurisdiction", "special"]
+                },
+                "Article 35 - The Judges": {
+                    content: `The judges of the Supreme Court, the High Court and all other Courts established in pursuance of Article 34 hereof shall be appointed by the President.`,
+                    year: 1937,
+                    keywords: ["judges", "appointment", "president", "courts"]
+                },
+                "Article 36 - Trial of Offences": {
+                    content: `No person shall be tried on any criminal charge save in due course of law. Minor offences may be tried by courts of summary jurisdiction.`,
+                    year: 1937,
+                    keywords: ["trial", "offences", "criminal", "due process"]
+                },
+                "Article 37 - Special Courts": {
+                    content: `Nothing in this Constitution shall operate to invalidate the exercise of limited functions and powers of a judicial nature, in matters other than criminal matters, by any person or body of persons duly authorised by law to exercise such functions and powers.`,
+                    year: 1937,
+                    keywords: ["special courts", "judicial", "functions", "powers"]
+                },
+                "Article 38 - Treason": {
+                    content: `Treason shall consist only in levying war against the State, or assisting any State or person or inciting or conspiring with any person to levy war against the State, or attempting by force of arms or other violent means to overthrow the organs of government established by this Constitution.`,
+                    year: 1937,
+                    keywords: ["treason", "war", "state", "overthrow", "government"]
+                },
+                "Article 39 - Fundamental Rights (General)": {
+                    content: `The State guarantees in its laws to respect, and, as far as practicable, by its laws to defend and vindicate the personal rights of the citizen.`,
+                    year: 1937,
+                    keywords: ["fundamental rights", "personal rights", "citizen", "state"]
+                },
+                "Article 40 - Personal Rights": {
+                    content: `All citizens shall, as human persons, be held equal before the law. This shall not be held to mean that the State shall not in its enactments have due regard to differences of capacity, physical and moral, and of social function.`,
+                    year: 1937,
+                    keywords: ["personal rights", "equality", "law", "citizens"]
+                },
+                "Article 41 - The Family": {
+                    content: `The State recognises the Family as the natural primary and fundamental unit group of Society, and as a moral institution possessing inalienable and imprescriptible rights, antecedent and superior to all positive law.`,
+                    year: 1937,
+                    keywords: ["family", "society", "rights", "institution"]
+                },
+                "Article 42 - Education": {
+                    content: `The State acknowledges that the primary and natural educator of the child is the Family and guarantees to respect the inalienable right and duty of parents to provide, according to their means, for the religious and moral, intellectual, physical and social education of their children.`,
+                    year: 1937,
+                    keywords: ["education", "family", "parents", "children", "rights"]
+                },
+                "Article 43 - Private Property": {
+                    content: `The State acknowledges that man, in virtue of his rational being, has the natural right, antecedent to positive law, to the private ownership of external goods.`,
+                    year: 1937,
+                    keywords: ["property", "private", "ownership", "rights"]
+                },
+                "Article 44 - Religion": {
+                    content: `The State acknowledges that the homage of public worship is due to Almighty God. It shall hold His Name in reverence, and shall respect and honour religion.`,
+                    year: 1937,
+                    keywords: ["religion", "worship", "god", "freedom"]
+                },
+                "Article 45 - Directive Principles of Social Policy": {
+                    content: `The principles of social policy set forth in this Article are intended for the general guidance of the Oireachtas. The application of those principles in the making of laws shall be the care of the Oireachtas exclusively.`,
+                    year: 1937,
+                    keywords: ["social policy", "directive principles", "guidance", "oireachtas"]
+                },
+                "Article 46 - Amendment of the Constitution": {
+                    content: `Any provision of this Constitution may be amended, whether by way of variation, addition, or repeal, in the manner provided by this Article.`,
+                    year: 1937,
+                    keywords: ["amendment", "constitution", "variation", "repeal"]
+                },
+                "Article 47 - The Referendum": {
+                    content: `Every proposal for an amendment of this Constitution shall be initiated in Dáil Éireann as a Bill, and shall upon having been passed or deemed to have been passed by both Houses of the Oireachtas, be submitted by Referendum to the decision of the people.`,
+                    year: 1937,
+                    keywords: ["referendum", "amendment", "people", "decision"]
+                },
+                "Article 48 - Repeal of Constitution of Saorstát Éireann and Continuance of Laws": {
+                    content: `The Constitution of Saorstát Éireann in force immediately prior to the date of the coming into operation of this Constitution and the Constitution of the Irish Free State (Saorstát Éireann) Act, 1922, are hereby repealed.`,
+                    year: 1937,
+                    keywords: ["repeal", "continuance", "laws", "transition"]
+                },
+                "Article 49 - Entry into Force": {
+                    content: `This Constitution shall come into operation on the day following the expiration of a period of one hundred and eighty days after its approval by the people.`,
+                    year: 1937,
+                    keywords: ["entry", "force", "operation", "approval"]
+                },
+                "Article 50 - Transitory Provisions": {
+                    content: `Notwithstanding the repeal of the Constitution of Saorstát Éireann, and of the Constitution of the Irish Free State (Saorstát Éireann) Act, 1922, all laws in force in Saorstát Éireann immediately prior to the date of the coming into operation of this Constitution shall continue to be of full force and effect until the same or any of them shall have been repealed or amended by enactment of the Oireachtas.`,
+                    year: 1937,
+                    keywords: ["transitory", "provisions", "continuance", "laws"]
+                }
+            }
+        },
+
+        criminal: {
+            title: "Criminal Legislation",
+            description: "Laws defining criminal offenses, procedures, and punishments in Irish law",
+            icon: "fi fi-rs-handcuffs",
+            color: "indigo",
+            laws: {
+                "Criminal Justice Act 2006": {
+                    content: `Comprehensive legislation covering criminal procedure, evidence, sentencing, and administration of criminal justice. Includes provisions for bail, appeals, victim rights, witness protection, and the establishment of the Irish Prison Service. The Act also addresses organized crime and provides for enhanced sentencing for certain offenses.`,
+                    year: 2006,
+                    keywords: ["criminal justice", "procedure", "sentencing", "bail", "appeals", "victim rights"],
+                    url: "https://www.irishstatutebook.ie/eli/2006/act/26/enacted/en/html"
+                },
+                "Criminal Justice (Theft and Fraud Offences) Act 2001": {
+                    content: `Consolidates and reforms the law relating to theft and fraud offenses. Defines theft, robbery, burglary, handling stolen property, and various fraud offenses. Provides for penalties and procedural matters related to these offenses.`,
+                    year: 2001,
+                    keywords: ["theft", "fraud", "robbery", "burglary", "stolen property"],
+                    url: "https://www.irishstatutebook.ie/eli/2001/act/50/enacted/en/html"
+                },
+                "Criminal Law (Sexual Offences) Act 2017": {
+                    content: `Modernizes the law on sexual offenses, defines consent, protects vulnerable persons, and establishes procedures for sexual offense cases. Includes provisions for monitoring sex offenders and addresses child sexual abuse material.`,
+                    year: 2017,
+                    keywords: ["sexual offenses", "consent", "vulnerable persons", "child protection", "monitoring"],
+                    url: "https://www.irishstatutebook.ie/eli/2017/act/2/enacted/en/html"
+                },
+                "Misuse of Drugs Acts 1977-2017": {
+                    content: `Legislation controlling possession, supply, production, and importation of controlled substances. Establishes drug schedules and penalties for drug-related offenses. The Acts have been amended multiple times to address emerging drug trends and public health concerns.`,
+                    year: 1977,
+                    keywords: ["drugs", "controlled substances", "possession", "trafficking", "schedules"],
+                    url: "https://www.irishstatutebook.ie/eli/1977/act/12/enacted/en/html"
+                },
+                "Non-Fatal Offences Against the Person Act 1997": {
+                    content: `Defines crimes involving physical harm to individuals including assault, battery, poisoning, and various forms of violence. Specifies penalties and procedural requirements for non-fatal offenses.`,
+                    year: 1997,
+                    keywords: ["assault", "battery", "violence", "harm", "offenses"],
+                    url: "https://www.irishstatutebook.ie/eli/1997/act/26/enacted/en/html"
+                },
+                "Road Traffic Act 2010": {
+                    content: `Regulates use of public roads including driving offenses, vehicle standards, insurance requirements, and road safety measures. Includes penalties for traffic violations such as dangerous driving, drink driving, and uninsured driving.`,
+                    year: 2010,
+                    keywords: ["road traffic", "driving offenses", "vehicle standards", "insurance", "safety"],
+                    url: "https://www.irishstatutebook.ie/eli/2010/act/25/enacted/en/html"
+                },
+                "Criminal Justice (Public Order) Act 1994": {
+                    content: `Addresses public order offenses including intoxication, disorderly conduct, threatening behavior, and assault of peace officers. Provides powers to Gardaí for maintaining public order.`,
+                    year: 1994,
+                    keywords: ["public order", "disorderly conduct", "intoxication", "garda powers"],
+                    url: "https://www.irishstatutebook.ie/eli/1994/act/2/enacted/en/html"
+                },
+                "Proceeds of Crime Act 1996": {
+                    content: `Provides for the confiscation of criminal assets and establishes the Criminal Assets Bureau. Addresses money laundering and enables seizure of property derived from criminal conduct.`,
+                    year: 1996,
+                    keywords: ["proceeds of crime", "criminal assets", "confiscation", "money laundering"],
+                    url: "https://www.irishstatutebook.ie/eli/1996/act/30/enacted/en/html"
+                }
+            }
+        },
+
+        civil: {
+            title: "Civil Law & Codes",
+            description: "Laws governing civil matters, private relationships, and civil liability",
+            icon: "fi fi-rs-balance-scale",
+            color: "blue",
+            laws: {
+                "Civil Liability Act 1961": {
+                    content: `Comprehensive legislation on civil liability, negligence, damages, and compensation for personal injuries and property damage. Addresses contributory negligence, joint tortfeasors, and fatal injuries. The Act establishes principles for assessing damages in civil cases.`,
+                    year: 1961,
+                    keywords: ["civil liability", "negligence", "damages", "compensation", "personal injuries"],
+                    url: "https://www.irishstatutebook.ie/eli/1961/act/41/enacted/en/html"
+                },
+                "Land and Conveyancing Law Reform Act 2009": {
+                    content: `Modernizes land law, simplifies conveyancing procedures, and reforms property ownership and transfer mechanisms. Abolishes old feudal tenure rules and introduces modern land registration systems.`,
+                    year: 2009,
+                    keywords: ["land law", "conveyancing", "property", "ownership", "registration"],
+                    url: "https://www.irishstatutebook.ie/eli/2009/act/27/enacted/en/html"
+                },
+                "Family Law Act 1995": {
+                    content: `Provides for judicial separation, addresses property and financial matters in family breakdown, and establishes principles for maintenance and custody arrangements.`,
+                    year: 1995,
+                    keywords: ["family law", "judicial separation", "maintenance", "custody", "property"],
+                    url: "https://www.irishstatutebook.ie/eli/1995/act/26/enacted/en/html"
+                },
+                "Children and Family Relationships Act 2015": {
+                    content: `Reforms family law to reflect changing family structures, addresses guardianship, custody, access, and maintenance for children in various family situations including assisted reproduction and surrogacy.`,
+                    year: 2015,
+                    keywords: ["children", "family relationships", "guardianship", "custody", "maintenance"],
+                    url: "https://www.irishstatutebook.ie/eli/2015/act/9/enacted/en/html"
+                },
+                "Companies Act 2014": {
+                    content: `Comprehensive company law legislation governing formation, operation, and dissolution of companies and corporate entities. Consolidates previous companies acts and introduces new company types including the private company limited by shares (LTD).`,
+                    year: 2014,
+                    keywords: ["companies", "corporations", "business", "formation", "governance"],
+                    url: "https://www.irishstatutebook.ie/eli/2014/act/38/enacted/en/html"
+                },
+                "Consumer Protection Act 2007": {
+                    content: `Protects consumers from unfair commercial practices, misleading advertising, and provides remedies for consumer disputes. Establishes the Competition and Consumer Protection Commission and sets out consumer rights in various transactions.`,
+                    year: 2007,
+                    keywords: ["consumer protection", "commercial practices", "advertising", "rights", "disputes"],
+                    url: "https://www.irishstatutebook.ie/eli/2007/act/19/enacted/en/html"
+                },
+                "Succession Act 1965": {
+                    content: `Governs inheritance and succession rights, including wills, intestacy, and administration of estates. Establishes legal right shares for spouses and children.`,
+                    year: 1965,
+                    keywords: ["succession", "inheritance", "wills", "intestacy", "estates"],
+                    url: "https://www.irishstatutebook.ie/eli/1965/act/27/enacted/en/html"
+                },
+                "Landlord and Tenant Acts": {
+                    content: `Series of acts governing residential and commercial tenancies, including rights and obligations of landlords and tenants, rent control, and eviction procedures.`,
+                    year: 1980,
+                    keywords: ["landlord", "tenant", "tenancy", "rent", "eviction"],
+                    url: "https://www.irishstatutebook.ie/eli/1980/act/10/enacted/en/html"
+                }
+            }
+        },
+
+        administrative: {
+            title: "Administrative Law",
+            description: "Laws governing the activities of administrative agencies and public bodies",
+            icon: "fi fi-rs-building",
+            color: "teal",
+            laws: {
+                "Freedom of Information Act 2014": {
+                    content: `Provides public right of access to official records held by public bodies, establishes exemptions, and procedures for requesting information. Promotes transparency and accountability in public administration.`,
+                    year: 2014,
+                    keywords: ["freedom of information", "access", "records", "public bodies", "transparency"],
+                    url: "https://www.irishstatutebook.ie/eli/2014/act/30/enacted/en/html"
+                },
+                "Ombudsman Act 1980": {
+                    content: `Establishes Office of the Ombudsman to investigate complaints about public service providers and maladministration. The Ombudsman can investigate actions of government departments, local authorities, and other public bodies.`,
+                    year: 1980,
+                    keywords: ["ombudsman", "complaints", "public service", "maladministration", "investigation"],
+                    url: "https://www.irishstatutebook.ie/eli/1980/act/26/enacted/en/html"
+                },
+                "Local Government Act 2001": {
+                    content: `Governs structure, functions, and powers of local authorities, including planning, development, and local service provision. Establishes the modern framework for local government in Ireland.`,
+                    year: 2001,
+                    keywords: ["local government", "authorities", "planning", "services", "development"],
+                    url: "https://www.irishstatutebook.ie/eli/2001/act/37/enacted/en/html"
+                },
+                "Public Service Management Act 1997": {
+                    content: `Regulates management of public service, accountability of public servants, and performance management in public administration. Establishes the role of Secretaries General and their accountability to Oireachtas committees.`,
+                    year: 1997,
+                    keywords: ["public service", "management", "accountability", "administration", "performance"],
+                    url: "https://www.irishstatutebook.ie/eli/1997/act/27/enacted/en/html"
+                },
+                "Planning and Development Act 2000": {
+                    content: `Comprehensive legislation governing physical planning and development, including development plans, planning permissions, environmental impact assessment, and enforcement.`,
+                    year: 2000,
+                    keywords: ["planning", "development", "permissions", "environmental impact", "enforcement"],
+                    url: "https://www.irishstatutebook.ie/eli/2000/act/30/enacted/en/html"
+                },
+                "Data Protection Act 2018": {
+                    content: `Gives further effect to the GDPR in Irish law, establishes the Data Protection Commission, and provides for enforcement of data protection rights.`,
+                    year: 2018,
+                    keywords: ["data protection", "privacy", "gdpr", "personal data", "rights"],
+                    url: "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html"
+                },
+                "Official Languages Act 2003": {
+                    content: `Promotes the use of the Irish language in public services, establishes rights of the public to use Irish in dealings with the State, and requires public bodies to develop language schemes.`,
+                    year: 2003,
+                    keywords: ["official languages", "irish", "public services", "rights"],
+                    url: "https://www.irishstatutebook.ie/eli/2003/act/32/enacted/en/html"
+                }
+            }
+        },
+
+        labor: {
+            title: "Employment & Labor Law",
+            description: "Laws governing employment relationships and workplace rights",
+            icon: "fi fi-rs-briefcase",
+            color: "orange",
+            laws: {
+                "Employment Equality Acts 1998-2015": {
+                    content: `Prohibits discrimination in employment on grounds of gender, marital status, family status, sexual orientation, religion, age, disability, race, or membership of the Traveller community. Applies to recruitment, promotion, conditions of employment, training, and dismissal.`,
+                    year: 1998,
+                    keywords: ["employment", "equality", "discrimination", "rights", "workplace"],
+                    url: "https://www.irishstatutebook.ie/eli/1998/act/21/enacted/en/html"
+                },
+                "Unfair Dismissals Acts 1977-2015": {
+                    content: `Provides protection against unfair dismissal, defines fair and unfair dismissal, establishes procedures for claims, and provides remedies for unfairly dismissed employees. Applies to employees with at least one year's continuous service.`,
+                    year: 1977,
+                    keywords: ["dismissal", "unfair", "employment", "termination", "rights"],
+                    url: "https://www.irishstatutebook.ie/eli/1977/act/10/enacted/en/html"
+                },
+                "Organisation of Working Time Act 1997": {
+                    content: `Regulates working hours, rest periods, breaks, annual leave, public holidays, and night work. Establishes maximum working week of 48 hours and provides for overtime provisions and health assessments for night workers.`,
+                    year: 1997,
+                    keywords: ["working time", "hours", "breaks", "leave", "overtime"],
+                    url: "https://www.irishstatutebook.ie/eli/1997/act/20/enacted/en/html"
+                },
+                "National Minimum Wage Act 2000": {
+                    content: `Establishes national minimum wage rates, enforcement mechanisms, and provides for regular review of minimum wage levels. Applies to most employees aged 20 and over, with reduced rates for younger employees and trainees.`,
+                    year: 2000,
+                    keywords: ["minimum wage", "pay", "compensation", "earnings", "enforcement"],
+                    url: "https://www.irishstatutebook.ie/eli/2000/act/5/enacted/en/html"
+                },
+                "Safety, Health and Welfare at Work Act 2005": {
+                    content: `Comprehensive legislation on workplace safety, employer and employee duties, risk assessment, and enforcement of health and safety standards. Establishes the Health and Safety Authority and sets out detailed safety requirements for various workplaces.`,
+                    year: 2005,
+                    keywords: ["safety", "health", "welfare", "workplace", "protection"],
+                    url: "https://www.irishstatutebook.ie/eli/2005/act/10/enacted/en/html"
+                },
+                "Industrial Relations Act 1990": {
+                    content: `Governs collective bargaining, trade disputes, industrial action, and establishes procedures for resolving industrial relations disputes. Provides immunity for trade unions in certain circumstances and regulates picketing.`,
+                    year: 1990,
+                    keywords: ["industrial relations", "unions", "disputes", "collective bargaining", "industrial action"],
+                    url: "https://www.irishstatutebook.ie/eli/1990/act/19/enacted/en/html"
+                },
+                "Payment of Wages Act 1991": {
+                    content: `Regulates how wages are paid to employees, prohibits unauthorized deductions, and provides remedies for employees in case of unlawful deductions.`,
+                    year: 1991,
+                    keywords: ["wages", "payment", "deductions", "employees", "rights"],
+                    url: "https://www.irishstatutebook.ie/eli/1991/act/25/enacted/en/html"
+                },
+                "Parental Leave Acts 1998-2019": {
+                    content: `Provides for parental leave, force majeure leave, and parental's leave entitlements for employees to care for children.`,
+                    year: 1998,
+                    keywords: ["parental leave", "children", "care", "entitlements", "employees"],
+                    url: "https://www.irishstatutebook.ie/eli/1998/act/30/enacted/en/html"
+                }
+            }
+        },
+
+        regulations: {
+            title: "Regulations & Statutory Instruments",
+            description: "Secondary legislation including regulations, orders, and statutory instruments",
+            icon: "fi fi-rs-clipboard-list",
+            color: "purple",
+            laws: {
+                "Statutory Instruments Act 1947": {
+                    content: `Provides for the making, publication, and parliamentary scrutiny of statutory instruments. Establishes procedures for laying instruments before the Oireachtas and mechanisms for annulment.`,
+                    year: 1947,
+                    keywords: ["statutory instruments", "regulations", "orders", "secondary legislation", "scrutiny"],
+                    url: "https://www.irishstatutebook.ie/eli/1947/act/44/enacted/en/html"
+                },
+                "European Communities Act 1972": {
+                    content: `Provides for the implementation of European Union law in Ireland, including regulations, directives, and decisions. Establishes the constitutional basis for Ireland's membership of the European Union.`,
+                    year: 1972,
+                    keywords: ["european communities", "eu law", "implementation", "regulations", "directives"],
+                    url: "https://www.irishstatutebook.ie/eli/1972/act/27/enacted/en/html"
+                },
+                "Building Regulations": {
+                    content: `Technical standards for construction works including structure, fire safety, site preparation, moisture resistance, sound insulation, ventilation, hygiene, drainage, heat producing appliances, and conservation of fuel and energy.`,
+                    year: 1997,
+                    keywords: ["building", "construction", "standards", "safety", "energy conservation"],
+                    url: "https://www.irishstatutebook.ie/eli/1997/si/497/made/en/print"
+                },
+                "Planning and Development Regulations": {
+                    content: `Detailed regulations implementing the Planning and Development Act 2000, including procedures for planning applications, environmental impact assessments, and development contributions.`,
+                    year: 2001,
+                    keywords: ["planning", "development", "regulations", "applications", "environmental impact"],
+                    url: "https://www.irishstatutebook.ie/eli/2001/si/600/made/en/print"
+                },
+                "Safety, Health and Welfare at Work (General Application) Regulations 2007": {
+                    content: `Detailed health and safety regulations covering workplace requirements, equipment, personal protective equipment, display screen equipment, manual handling, and chemical agents.`,
+                    year: 2007,
+                    keywords: ["safety", "health", "workplace", "regulations", "equipment"],
+                    url: "https://www.irishstatutebook.ie/eli/2007/si/299/made/en/print"
+                },
+                "European Union (Withdrawal of the United Kingdom) Act 2020": {
+                    content: `Makes provision for the withdrawal of the United Kingdom from the European Union and for the continuation of certain arrangements between Ireland and the United Kingdom.`,
+                    year: 2020,
+                    keywords: ["european union", "united kingdom", "withdrawal", "brexit", "arrangements"],
+                    url: "https://www.irishstatutebook.ie/eli/2020/act/18/enacted/en/html"
+                }
+            }
+        }
+    };
+
+    // App State Management
+    let appState = {
+        favorites: JSON.parse(localStorage.getItem('favorites')) || [],
+        notes: JSON.parse(localStorage.getItem('notes')) || [],
+        currentSection: 'dashboard'
+    };
+
+    // iOS Detection
+    function detectIOS() {
+        return [
+            'iPad Simulator',
+            'iPhone Simulator',
+            'iPod Simulator',
+            'iPad',
+            'iPhone',
+            'iPod'
+        ].includes(navigator.platform) || 
+        (navigator.userAgent.includes("Mac") && "ontouchend" in document);
+    }
+
+    // PWA Initialization
+    function initializePWA() {
+        // Register service worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                // Simple inline service worker
+                const swCode = `
+                    const CACHE_NAME = 'irish-law-guide-ios-v1';
+                    self.addEventListener('install', (event) => {
+                        self.skipWaiting();
+                        console.log('SW installed');
+                    });
+                    self.addEventListener('activate', (event) => {
+                        self.clients.claim();
+                        console.log('SW activated');
+                    });
+                    self.addEventListener('fetch', (event) => {
+                        event.respondWith(fetch(event.request));
+                    });
+                `;
+
+                const blob = new Blob([swCode], { type: 'application/javascript' });
+                const swURL = URL.createObjectURL(blob);
+
+                navigator.serviceWorker.register(swURL)
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful');
+                        URL.revokeObjectURL(swURL);
+                    })
+                    .catch(function(err) {
+                        console.log('ServiceWorker registration failed: ', err);
+                    });
+            });
+        }
+
+        // Handle app launched from home screen
+        if (window.navigator.standalone) {
+            document.body.classList.add('standalone');
+            console.log('Launched from home screen');
+        }
+    }
+
+    // iOS-specific optimizations
+    function optimizeForIOS() {
+        if (detectIOS()) {
+            document.body.classList.add('ios-device');
+            console.log('iOS device detected');
+            
+            // Prevent elastic scrolling on body
+            document.body.style.overscrollBehavior = 'none';
+            
+            // Add touch event listeners for better performance
+            document.addEventListener('touchstart', function() {}, { passive: true });
+            document.addEventListener('touchmove', function() {}, { passive: true });
+            
+            // Improve button touch targets
+            const buttons = document.querySelectorAll('button, .action-btn, .action-button');
+            buttons.forEach(btn => {
+                btn.style.minHeight = '44px';
+                btn.style.minWidth = '44px';
+            });
+
+            // Prevent zoom on input focus
+            const inputs = document.querySelectorAll('input, textarea, select');
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.style.fontSize = '16px';
+                });
+            });
+        }
+    }
+
+    // Enhanced sharing for iOS
+    function shareLaw(lawTitle) {
+        let lawData = null;
+        let categoryData = null;
+        
+        for (const [categoryKey, category] of Object.entries(irishLawData)) {
+            if (category.laws[lawTitle]) {
+                lawData = category.laws[lawTitle];
+                categoryData = category;
+                break;
+            }
+        }
+        
+        if (lawData) {
+            const shareText = `${lawTitle} (${lawData.year})\n\n${lawData.content.substring(0, 200)}...\n\nCategory: ${categoryData.title}\n\nShared via Irish Law Guide App`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: lawTitle,
+                    text: shareText,
+                    url: lawData.url || window.location.href
+                }).catch(err => {
+                    console.log('Error sharing:', err);
+                    fallbackShare(shareText);
+                });
+            } else {
+                fallbackShare(shareText);
+            }
+        }
+    }
+
+    function fallbackShare(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => {
+                showNotification('Copied to clipboard', 'success');
+            }).catch(err => {
+                // Fallback for older iOS
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                showNotification('Copied to clipboard', 'success');
+            });
+        }
+    }
+
+    // Initialize the app with iOS optimizations
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Initializing Irish Law Guide...');
+        
+        // Initialize PWA features
+        initializePWA();
+        
+        // Apply iOS optimizations
+        optimizeForIOS();
+        
+        // Initialize main app
+        showSection('dashboard');
+        setupSearch();
+        updateStats();
+        
+        // Hide loading screen
+        setTimeout(() => {
+            const loadingElement = document.querySelector('.loading');
+            if (loadingElement) {
+                loadingElement.style.display = 'none';
+            }
+        }, 1000);
+    });
+
+    // Your existing functions (keep them as they are)
+    function showSection(section) {
+        appState.currentSection = section;
+        const contentArea = document.getElementById('contentArea');
+        
+        // Update active button
+        document.querySelectorAll('.action-btn').forEach(btn => btn.classList.remove('active'));
+        const activeBtn = document.getElementById(`btn${section.charAt(0).toUpperCase() + section.slice(1)}`);
+        if (activeBtn) activeBtn.classList.add('active');
+        
+        switch(section) {
+            case 'dashboard':
+                displayDashboard();
+                break;
+            case 'criminal':
+                displayCategory('criminal');
+                break;
+            case 'labor':
+                displayCategory('labor');
+                break;
+            case 'administrative':
+                displayCategory('administrative');
+                break;
+            case 'constitution':
+                displayConstitution();
+                break;
+            case 'civil':
+                displayCategory('civil');
+                break;
+            case 'regulations':
+                displayCategory('regulations');
+                break;
+            case 'favorites':
+                displayFavorites();
+                break;
+            case 'notes':
+                displayAllNotes();
+                break;
+        }
+    }
+
+    function displayDashboard() {
+        const contentArea = document.getElementById('contentArea');
+        
+        // Calculate total laws
+        let totalLaws = 0;
+        Object.values(irishLawData).forEach(category => {
+            totalLaws += Object.keys(category.laws).length;
+        });
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <h2 class="section-title"><i class="fi fi-rs-dashboard"></i> Irish Law Dashboard</h2>
+                <div style="margin-bottom: 20px; padding: 15px; background: var(--light-green); border-radius: 10px; border-left: 4px solid var(--primary-green);">
+                    <strong>Complete Irish Legislation Database</strong> - ${totalLaws}+ laws and regulations from Irish Statute Book
+                </div>
+                
+                <div class="law-categories">
+                    ${Object.entries(irishLawData).map(([key, category]) => `
+                        <div class="law-category ${category.color}" onclick="showSection('${key}')">
+                            <div class="category-header">
+                                <div class="category-icon ${category.color}"><i class="${category.icon}"></i></div>
+                                <div class="category-title ${category.color}">${category.title}</div>
+                            </div>
+                            <div class="category-description">
+                                ${category.description}
+                            </div>
+                            <div class="category-stats">
+                                <span>${Object.keys(category.laws).length} Laws</span>
+                                <span>${getEarliestYear(category.laws)}-${getLatestYear(category.laws)}</span>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div style="margin-top: 30px;">
+                    <h3 style="color: var(--dark-green); margin-bottom: 15px;"><i class="fi fi-rs-chart-pie"></i> Legal System Overview</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                        <div style="background: var(--light-green); padding: 15px; border-radius: 10px; text-align: center;">
+                            <div style="font-size: 1.2em; font-weight: bold; color: var(--primary-green);">${Object.keys(irishLawData).length}</div>
+                            <div style="font-size: 0.9em; color: var(--text-light);">Major Categories</div>
+                        </div>
+                        <div style="background: #E8EAF6; padding: 15px; border-radius: 10px; text-align: center;">
+                            <div style="font-size: 1.2em; font-weight: bold; color: var(--indigo);">${totalLaws}+</div>
+                            <div style="font-size: 0.9em; color: var(--text-light);">Primary Acts</div>
+                        </div>
+                        <div style="background: #FFF3E0; padding: 15px; border-radius: 10px; text-align: center;">
+                            <div style="font-size: 1.2em; font-weight: bold; color: var(--orange);">1000+</div>
+                            <div style="font-size: 0.9em; color: var(--text-light);">Regulations</div>
+                        </div>
+                        <div style="background: #E0F2F1; padding: 15px; border-radius: 10px; text-align: center;">
+                            <div style="font-size: 1.2em; font-weight: bold; color: var(--teal);">50</div>
+                            <div style="font-size: 0.9em; color: var(--text-light);">Constitutional Articles</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 30px;">
+                    <h3 style="color: var(--dark-green); margin-bottom: 15px;"><i class="fi fi-rs-lightbulb"></i> Quick Access Tools</h3>
+                    <div class="tools-grid">
+                        <div class="tool-card" onclick="showSection('favorites')">
+                            <i class="fi fi-rs-star tool-icon"></i>
+                            <h3>My Favorites</h3>
+                            <p>Access your bookmarked laws and regulations</p>
+                        </div>
+                        <div class="tool-card" onclick="showSection('constitution')">
+                            <i class="fi fi-rs-document tool-icon"></i>
+                            <h3>Constitution</h3>
+                            <p>Browse all 50 Constitutional Articles</p>
+                        </div>
+                        <div class="tool-card" onclick="showSection('criminal')">
+                            <i class="fi fi-rs-handcuffs tool-icon"></i>
+                            <h3>Criminal Law</h3>
+                            <p>Browse criminal legislation and procedures</p>
+                        </div>
+                        <div class="tool-card" onclick="exportData()">
+                            <i class="fi fi-rs-download tool-icon"></i>
+                            <h3>Export Data</h3>
+                            <p>Export your notes and favorites</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    function displayConstitution() {
+        const categoryData = irishLawData.constitution;
+        const contentArea = document.getElementById('contentArea');
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <button class="back-btn" onclick="showSection('dashboard')">
+                    <i class="fi fi-rs-arrow-left"></i> Back to Dashboard
+                </button>
+                
+                <h2 class="section-title ${categoryData.color}"><i class="${categoryData.icon}"></i> ${categoryData.title}</h2>
+                <div style="margin-bottom: 20px; padding: 15px; background: ${getCategoryBackground(categoryData.color)}; border-radius: 10px; border-left: 4px solid ${getCategoryColor(categoryData.color)};">
+                    <strong>${categoryData.description}</strong> - All 50 Articles of Bunreacht na hÉireann
+                </div>
+                
+                <div class="constitution-articles">
+                    ${Object.entries(categoryData.laws).map(([title, data]) => `
+                        <div class="article-card" onclick="showLawDetail('constitution', '${title.replace(/'/g, "\\'")}')">
+                            <div class="article-number">${title}</div>
+                            <div class="article-card-content">${data.content.substring(0, 150)}...</div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        `;
+    }
+
+    function displayCategory(categoryKey) {
+        const categoryData = irishLawData[categoryKey];
+        const contentArea = document.getElementById('contentArea');
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <button class="back-btn" onclick="showSection('dashboard')">
+                    <i class="fi fi-rs-arrow-left"></i> Back to Dashboard
+                </button>
+                
+                <h2 class="section-title ${categoryData.color}"><i class="${categoryData.icon}"></i> ${categoryData.title}</h2>
+                <div style="margin-bottom: 20px; padding: 15px; background: ${getCategoryBackground(categoryData.color)}; border-radius: 10px; border-left: 4px solid ${getCategoryColor(categoryData.color)};">
+                    <strong>${categoryData.description}</strong>
+                </div>
+                
+                <div class="article-list">
+                    ${Object.entries(categoryData.laws).map(([title, data]) => `
+                        <div class="article-item ${categoryData.color} ${appState.favorites.includes(title) ? 'favorite' : ''}" onclick="showLawDetail('${categoryKey}', '${title.replace(/'/g, "\\'")}')">
+                            <div class="article-header">
+                                <div class="article-title">${title}</div>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <span class="article-year ${categoryData.color}">${data.year}</span>
+                                    <button class="favorite-btn" onclick="event.stopPropagation(); toggleFavorite('${title.replace(/'/g, "\\'")}')">
+                                        ${appState.favorites.includes(title) ? '<i class="fi fi-ss-star"></i>' : '<i class="fi fi-rs-star"></i>'}
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="article-content">${data.content.substring(0, 120)}...</div>
+                            <div class="article-keywords">
+                                ${data.keywords.slice(0, 4).map(keyword => `<span class="keyword ${categoryData.color}">${keyword}</span>`).join('')}
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        `;
+    }
+
+    function showLawDetail(categoryKey, lawTitle) {
+        const categoryData = irishLawData[categoryKey];
+        const lawData = categoryData.laws[lawTitle];
+        const lawNotes = appState.notes.filter(note => note.law === lawTitle);
+        const contentArea = document.getElementById('contentArea');
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <button class="back-btn" onclick="showSection('${categoryKey}')">
+                    <i class="fi fi-rs-arrow-left"></i> Back to ${categoryData.title}
+                </button>
+                
+                <h2 class="section-title ${categoryData.color}">${lawTitle}</h2>
+                
+                <div class="action-buttons">
+                    <button class="action-button ${categoryData.color}" onclick="toggleFavorite('${lawTitle.replace(/'/g, "\\'")}')">
+                        ${appState.favorites.includes(lawTitle) ? '<i class="fi fi-ss-star"></i> Remove Favorite' : '<i class="fi fi-rs-star"></i> Add to Favorites'}
+                    </button>
+                    ${lawData.url ? `
+                    <button class="action-button secondary" onclick="openOfficialSource('${lawData.url}')">
+                        <i class="fi fi-rs-external-link"></i> View Official Source
+                    </button>
+                    ` : ''}
+                    <button class="action-button secondary" onclick="shareLaw('${lawTitle.replace(/'/g, "\\'")}')">
+                        <i class="fi fi-rs-share"></i> Share Law
+                    </button>
+                    <button class="action-button warning" onclick="scrollToNotes()">
+                        <i class="fi fi-rs-edit"></i> Add Note
+                    </button>
+                </div>
+                
+                <div style="margin-bottom: 20px; padding: 15px; background: ${getCategoryBackground(categoryData.color)}; border-radius: 10px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                        <strong style="color: ${getCategoryColor(categoryData.color)};">${categoryKey === 'constitution' ? 'Adopted' : 'Enacted'}: ${lawData.year}</strong>
+                        <span style="background: ${getCategoryColor(categoryData.color)}; color: white; padding: 4px 8px; border-radius: 8px; font-size: 0.8em;">
+                            ${categoryData.title}
+                        </span>
+                    </div>
+                </div>
+                
+                <div style="line-height: 1.7; color: #555; font-size: 1.05em; background: ${getCategoryBackground(categoryData.color)}; padding: 25px; border-radius: 12px; border-left: 4px solid ${getCategoryColor(categoryData.color)}; margin-bottom: 20px;">
+                    <p>${lawData.content}</p>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <h3 style="color: ${getCategoryColor(categoryData.color)}; margin-bottom: 10px;"><i class="fi fi-rs-search"></i> Search Keywords:</h3>
+                    <div class="article-keywords">
+                        ${lawData.keywords.map(keyword => `<span class="keyword ${categoryData.color}">${keyword}</span>`).join('')}
+                    </div>
+                </div>
+                
+                <div class="notes-section">
+                    <h3 class="notes-title"><i class="fi fi-rs-edit"></i> Notes for this Law</h3>
+                    
+                    <textarea class="notes-input" id="noteInput" placeholder="Add your notes about this law... You can include links to external resources or personal interpretations."></textarea>
+                    <button class="action-button ${categoryData.color}" onclick="addNoteToLaw('${lawTitle.replace(/'/g, "\\'")}')">
+                        <i class="fi fi-rs-disk"></i> Save Note
+                    </button>
+                    
+                    <div class="notes-list" id="notesList">
+                        ${lawNotes.map((note, index) => `
+                            <div class="note-item">
+                                <div class="note-date">${new Date(note.date).toLocaleDateString()} ${new Date(note.date).toLocaleTimeString()}</div>
+                                <div class="note-content">${note.content}</div>
+                                <div class="note-actions">
+                                    <button class="action-button secondary" onclick="shareNote(${index}, '${lawTitle.replace(/'/g, "\\'")}')" style="padding: 8px 15px; font-size: 0.8em;">
+                                        <i class="fi fi-rs-share"></i> Share
+                                    </button>
+                                    <button class="action-button warning" onclick="deleteNote(${index}, '${lawTitle.replace(/'/g, "\\'")}')" style="padding: 8px 15px; font-size: 0.8em;">
+                                        <i class="fi fi-rs-trash"></i> Delete
+                                    </button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    // Utility functions
+    function getCategoryColor(color) {
+        const colors = {
+            green: 'var(--primary-green)',
+            blue: 'var(--blue)',
+            purple: 'var(--purple)',
+            orange: 'var(--orange)',
+            teal: 'var(--teal)',
+            indigo: 'var(--indigo)'
+        };
+        return colors[color] || 'var(--primary-green)';
+    }
+
+    function getCategoryBackground(color) {
+        const backgrounds = {
+            green: 'var(--light-green)',
+            blue: '#E3F2FD',
+            purple: '#F3E5F5',
+            orange: '#FFF3E0',
+            teal: '#E0F2F1',
+            indigo: '#E8EAF6'
+        };
+        return backgrounds[color] || 'var(--light-green)';
+    }
+
+    function getEarliestYear(laws) {
+        return Math.min(...Object.values(laws).map(law => law.year));
+    }
+
+    function getLatestYear(laws) {
+        return Math.max(...Object.values(laws).map(law => law.year));
+    }
+
+    function openOfficialSource(url) {
+        window.open(url, '_blank');
+    }
+
+    // Favorite Management
+    function toggleFavorite(lawTitle) {
+        const index = appState.favorites.indexOf(lawTitle);
+        if (index > -1) {
+            appState.favorites.splice(index, 1);
+            showNotification('Removed from favorites', 'info');
+        } else {
+            appState.favorites.push(lawTitle);
+            showNotification('Added to favorites', 'success');
+        }
+        localStorage.setItem('favorites', JSON.stringify(appState.favorites));
+        updateStats();
+        
+        // Refresh current view
+        if (appState.currentSection === 'favorites') {
+            displayFavorites();
+        } else {
+            const currentCategory = appState.currentSection;
+            if (currentCategory !== 'dashboard' && currentCategory !== 'notes') {
+                if (currentCategory === 'constitution') {
+                    displayConstitution();
+                } else {
+                    displayCategory(currentCategory);
+                }
+            }
+        }
+    }
+
+    function displayFavorites() {
+        const contentArea = document.getElementById('contentArea');
+        const favorites = appState.favorites;
+        
+        if (favorites.length === 0) {
+            contentArea.innerHTML = `
+                <div class="content-section">
+                    <h2 class="section-title"><i class="fi fi-rs-star"></i> Favorite Laws</h2>
+                    <div style="text-align: center; padding: 40px 20px; color: var(--text-light);">
+                        <div style="font-size: 3em; margin-bottom: 20px; color: var(--warning);"><i class="fi fi-rs-star"></i></div>
+                        <h3 style="color: var(--dark-green); margin-bottom: 10px;">No Favorites Yet</h3>
+                        <p>Click the star icon on any law to add it to favorites.</p>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+        
+        // Group favorites by category
+        const favoritesByCategory = {};
+        favorites.forEach(lawTitle => {
+            // Find which category this law belongs to
+            for (const [categoryKey, categoryData] of Object.entries(irishLawData)) {
+                if (categoryData.laws[lawTitle]) {
+                    if (!favoritesByCategory[categoryKey]) {
+                        favoritesByCategory[categoryKey] = [];
+                    }
+                    favoritesByCategory[categoryKey].push({
+                        title: lawTitle,
+                        data: categoryData.laws[lawTitle],
+                        category: categoryData
+                    });
+                    break;
+                }
+            }
+        });
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <h2 class="section-title"><i class="fi fi-rs-star"></i> Favorite Laws (${favorites.length})</h2>
+                ${Object.entries(favoritesByCategory).map(([categoryKey, laws]) => `
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="color: ${getCategoryColor(laws[0].category.color)}; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid ${getCategoryColor(laws[0].category.color)};">
+                            <i class="${laws[0].category.icon}"></i> ${laws[0].category.title}
+                        </h3>
+                        <div class="article-list">
+                            ${laws.map(law => `
+                                <div class="article-item ${law.category.color} favorite" onclick="showLawDetail('${categoryKey}', '${law.title.replace(/'/g, "\\'")}')">
+                                    <div class="article-header">
+                                        <div class="article-title">${law.title}</div>
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <span class="article-year ${law.category.color}">${law.data.year}</span>
+                                            <button class="favorite-btn" onclick="event.stopPropagation(); toggleFavorite('${law.title.replace(/'/g, "\\'")}')">
+                                                <i class="fi fi-ss-star"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="article-content">${law.data.content.substring(0, 120)}...</div>
+                                    <div class="article-keywords">
+                                        ${law.data.keywords.slice(0, 3).map(keyword => `<span class="keyword ${law.category.color}">${keyword}</span>`).join('')}
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+    }
+
+    // Notes Management
+    function addNoteToLaw(lawTitle) {
+        const noteInput = document.getElementById('noteInput');
+        const content = noteInput.value.trim();
+        
+        if (content) {
+            const note = {
+                law: lawTitle,
+                content: content,
+                date: new Date().toISOString()
+            };
+            
+            appState.notes.push(note);
+            localStorage.setItem('notes', JSON.stringify(appState.notes));
+            noteInput.value = '';
+            updateStats();
+            showNotification('Note saved successfully', 'success');
+            
+            // Refresh the notes display
+            const currentCategory = appState.currentSection;
+            if (currentCategory !== 'dashboard' && currentCategory !== 'notes' && currentCategory !== 'favorites') {
+                showLawDetail(currentCategory, lawTitle);
+            }
+        } else {
+            showNotification('Please enter note content', 'warning');
+        }
+    }
+
+    function deleteNote(noteIndex, lawTitle) {
+        appState.notes.splice(noteIndex, 1);
+        localStorage.setItem('notes', JSON.stringify(appState.notes));
+        updateStats();
+        showNotification('Note deleted', 'info');
+        
+        // Refresh current view
+        if (appState.currentSection === 'notes') {
+            displayAllNotes();
+        } else {
+            const currentCategory = appState.currentSection;
+            if (currentCategory !== 'dashboard' && currentCategory !== 'favorites') {
+                showLawDetail(currentCategory, lawTitle);
+            }
+        }
+    }
+
+    function displayAllNotes() {
+        const contentArea = document.getElementById('contentArea');
+        const notes = appState.notes;
+        
+        if (notes.length === 0) {
+            contentArea.innerHTML = `
+                <div class="content-section">
+                    <h2 class="section-title"><i class="fi fi-rs-edit"></i> My Notes</h2>
+                    <div style="text-align: center; padding: 40px 20px; color: var(--text-light);">
+                        <div style="font-size: 3em; margin-bottom: 20px; color: var(--warning);"><i class="fi fi-rs-edit"></i></div>
+                        <h3 style="color: var(--dark-green); margin-bottom: 10px;">No Notes Yet</h3>
+                        <p>Add notes to laws by clicking "Add Note" in any law detail view.</p>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+        
+        // Group notes by law
+        const notesByLaw = {};
+        notes.forEach(note => {
+            if (!notesByLaw[note.law]) {
+                notesByLaw[note.law] = [];
+            }
+            notesByLaw[note.law].push(note);
+        });
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <h2 class="section-title"><i class="fi fi-rs-edit"></i> My Notes (${notes.length})</h2>
+                ${Object.entries(notesByLaw).map(([lawTitle, lawNotes]) => `
+                    <div style="margin-bottom: 30px; padding: 20px; background: var(--light-green); border-radius: 12px;">
+                        <h3 style="color: var(--dark-green); margin-bottom: 15px; cursor: pointer;" onclick="findAndShowLaw('${lawTitle.replace(/'/g, "\\'")}')">
+                            <i class="fi fi-rs-document"></i> ${lawTitle}
+                        </h3>
+                        <div class="notes-list">
+                            ${lawNotes.map((note, index) => `
+                                <div class="note-item">
+                                    <div class="note-date">${new Date(note.date).toLocaleDateString()} ${new Date(note.date).toLocaleTimeString()}</div>
+                                    <div class="note-content">${note.content}</div>
+                                    <div class="note-actions">
+                                        <button class="action-button secondary" onclick="shareNote(${appState.notes.indexOf(note)}, '${lawTitle.replace(/'/g, "\\'")}')" style="padding: 8px 15px; font-size: 0.8em;">
+                                            <i class="fi fi-rs-share"></i> Share
+                                        </button>
+                                        <button class="action-button warning" onclick="deleteNote(${appState.notes.indexOf(note)}, '${lawTitle.replace(/'/g, "\\'")}')" style="padding: 8px 15px; font-size: 0.8em;">
+                                            <i class="fi fi-rs-trash"></i> Delete
+                                        </button>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+    }
+
+    function findAndShowLaw(lawTitle) {
+        // Find which category contains this law
+        for (const [categoryKey, categoryData] of Object.entries(irishLawData)) {
+            if (categoryData.laws[lawTitle]) {
+                showLawDetail(categoryKey, lawTitle);
+                return;
+            }
+        }
+    }
+
+    // Notification System
+    function showNotification(message, type = 'info') {
+        const notification = document.createElement('div');
+        const bgColor = type === 'success' ? 'var(--primary-green)' : 
+                       type === 'warning' ? 'var(--warning)' : 'var(--blue)';
+        
+        notification.style.cssText = `
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            background: ${bgColor};
+            color: white;
+            border-radius: 8px;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            animation: slideIn 0.3s ease;
+            max-width: 300px;
+        `;
+        
+        // Add animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        notification.textContent = message;
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.remove();
+            style.remove();
+        }, 3000);
+    }
+
+    function shareNote(noteIndex, lawTitle) {
+        const note = appState.notes[noteIndex];
+        const shareText = `My note on ${lawTitle}:\n\n${note.content}\n\nDate: ${new Date(note.date).toLocaleDateString()}\n\nShared via Irish Law Guide App`;
+        
+        if (navigator.share) {
+            navigator.share({
+                title: `Note on ${lawTitle}`,
+                text: shareText
+            });
+        } else {
+            navigator.clipboard.writeText(shareText).then(() => {
+                showNotification('Note copied to clipboard', 'success');
+            });
+        }
+    }
+
+    // Search Functionality
+    function setupSearch() {
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase().trim();
+            if (searchTerm.length > 1) {
+                performSearch(searchTerm);
+            } else if (searchTerm.length === 0) {
+                showSection(appState.currentSection);
+            }
+        });
+    }
+
+    function performSearch(term) {
+        const contentArea = document.getElementById('contentArea');
+        let results = [];
+        
+        // Search in all categories
+        Object.entries(irishLawData).forEach(([categoryKey, categoryData]) => {
+            Object.entries(categoryData.laws).forEach(([title, data]) => {
+                const searchableText = (title + ' ' + data.content + ' ' + data.keywords.join(' ')).toLowerCase();
+                if (searchableText.includes(term)) {
+                    results.push({ 
+                        type: categoryData.title, 
+                        title, 
+                        content: data.content,
+                        keywords: data.keywords,
+                        year: data.year,
+                        category: categoryKey,
+                        categoryData: categoryData,
+                        isFavorite: appState.favorites.includes(title)
+                    });
+                }
+            });
+        });
+        
+        displaySearchResults(results, term);
+    }
+
+    function displaySearchResults(results, searchTerm) {
+        const contentArea = document.getElementById('contentArea');
+        
+        if (results.length === 0) {
+            contentArea.innerHTML = `
+                <div class="content-section">
+                    <h2 class="section-title"><i class="fi fi-rs-search"></i> Search Results for "${searchTerm}"</h2>
+                    <div style="text-align: center; padding: 40px 20px; color: var(--text-light);">
+                        <div style="font-size: 3em; margin-bottom: 20px; color: var(--text-light);"><i class="fi fi-rs-search"></i></div>
+                        <h3 style="color: var(--dark-green); margin-bottom: 10px;">No Results Found</h3>
+                        <p>Try different keywords. You can search by: crime, employment, contract, property, constitution, etc.</p>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+        
+        contentArea.innerHTML = `
+            <div class="content-section">
+                <h2 class="section-title"><i class="fi fi-rs-search"></i> Search Results for "${searchTerm}"</h2>
+                <div style="margin-bottom: 20px; padding: 15px; background: var(--light-green); border-radius: 10px; border-left: 4px solid var(--secondary-green);">
+                    Found <strong>${results.length}</strong> results matching "<strong>${searchTerm}</strong>"
+                </div>
+                <div class="article-list">
+                    ${results.map(result => `
+                        <div class="article-item ${result.categoryData.color} ${result.isFavorite ? 'favorite' : ''}" onclick="showLawDetail('${result.category}', '${result.title.replace(/'/g, "\\'")}')">
+                            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+                                <div class="article-title">${result.title}</div>
+                                <span style="background: ${getCategoryColor(result.categoryData.color)}; color: white; padding: 4px 8px; border-radius: 12px; font-size: 0.7em; font-weight: 600;">${result.type}</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                                <span style="color: var(--text-light); font-size: 0.8em;">${result.year}</span>
+                            </div>
+                            <div class="article-content">${result.content.substring(0, 120)}...</div>
+                            <div class="article-keywords">
+                                ${result.keywords.slice(0, 3).map(keyword => `<span class="keyword ${result.categoryData.color}">${keyword}</span>`).join('')}
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        `;
+    }
+
+    // Utility Functions
+    function updateStats() {
+        document.getElementById('favoriteCount').textContent = appState.favorites.length;
+        document.getElementById('notesCount').textContent = appState.notes.length;
+        
+        // Calculate total laws
+        let totalLaws = 0;
+        Object.values(irishLawData).forEach(category => {
+            totalLaws += Object.keys(category.laws).length;
+        });
+        document.getElementById('totalLaws').textContent = totalLaws + '+';
+        
+        document.getElementById('categoriesCount').textContent = Object.keys(irishLawData).length;
+    }
+
+    function scrollToNotes() {
+        const notesSection = document.querySelector('.notes-section');
+        if (notesSection) {
+            notesSection.scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('noteInput').focus();
+        }
+    }
+
+    function exportData() {
+        const data = {
+            favorites: appState.favorites,
+            notes: appState.notes,
+            exportDate: new Date().toISOString(),
+            version: 'Irish Law Guide v5.0'
+        };
+        
+        const dataStr = JSON.stringify(data, null, 2);
+        const dataBlob = new Blob([dataStr], {type: 'application/json'});
+        
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(dataBlob);
+        link.download = `irish-law-guide-backup-${new Date().toISOString().split('T')[0]}.json`;
+        link.click();
+        
+        showNotification('Data exported successfully', 'success');
+    }
+</script>
+
+<script>
+// Register Service Worker
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/js/sw.js')
+      .then((registration) => {
+        console.log('SW registered: ', registration);
+      })
+      .catch((registrationError) => {
+        console.log('SW registration failed: ', registrationError);
+      });
+  });
+}
+</script>
+
+</body>
+</html>
